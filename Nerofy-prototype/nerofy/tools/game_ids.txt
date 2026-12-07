@@ -1,0 +1,208 @@
+mobilelegends,Mobile Legends
+honorofkings,Honor of Kings
+arenaofvalor,Arena of Valor
+wildrift,Wild Rift
+pokemonunite,Pokemon UNITE
+magicchessgogo,Magic Chess Go Go
+mobilelegendsadventure,Mobile Legends Adventure
+heroesevolved,Heroes Evolved
+onmyojiarena,Onmyoji Arena
+autochess,Auto Chess
+supermechachampions,Super Mecha Champions
+vainglory,Vainglory
+freefire,Free Fire
+freefiremax,Free Fire MAX
+pubgmobile,PUBG Mobile
+pubgmobilelite,PUBG Mobile Lite
+pubgnewstate,PUBG New State
+farlight84,Farlight 84
+bloodstrike,Blood Strike
+rulesofsurvival,Rules of Survival
+knivesout,Knives Out
+cyberhunter,Cyber Hunter
+fortnite,Fortnite
+apexlegendsmobile,Apex Legends Mobile
+sausageman,Sausage Man
+hyperfront,Hyper Front
+standoff2,Standoff 2
+bulletecho,Bullet Echo
+criticalops,Critical Ops
+pixelgun3d,Pixel Gun 3D
+valorant,Valorant
+callofdutymobile,Call of Duty Mobile
+deltaforce,Delta Force
+pointblank,Point Blank
+arenabreakout,Arena Breakout
+rainbowsixmobile,Rainbow Six Mobile
+warface,Warface
+crossfiremobile,CrossFire Mobile
+specialforce2,Special Force 2
+moderncombat5,Modern Combat 5
+modernstrikeonline,Modern Strike Online
+gunshipbattle,Gunship Battle
+deadtrigger2,Dead Trigger 2
+genshinimpact,Genshin Impact
+honkaistarrail,Honkai: Star Rail
+zenlesszonezero,Zenless Zone Zero
+honkaiimpact3rd,Honkai Impact 3rd
+wutheringwaves,Wuthering Waves
+toweroffantasy,Tower of Fantasy
+ragnarokmeternallove,Ragnarok M Eternal Love
+ragnarokxnextgeneration,Ragnarok X Next Generation
+ragnarokorigin,Ragnarok Origin
+ragnarokonline,Ragnarok Online
+lineage2m,Lineage 2M
+lineagew,Lineage W
+blackdesertmobile,Black Desert Mobile
+bladesoulrevolution,Blade & Soul Revolution
+sevenknights,Seven Knights
+sevenknights2,Seven Knights 2
+epicseven,Epic Seven
+fategrandorder,Fate/Grand Order
+bluearchive,Blue Archive
+arknights,Arknights
+azurlane,Azur Lane
+girlsfrontline,Girls Frontline
+punishinggrayraven,Punishing Gray Raven
+reverse1999,Reverse 1999
+dragonnestm,Dragon Nest M
+afkarena,AFK Arena
+afkjourney,AFK Journey
+raidshadowlegends,Raid Shadow Legends
+diabloimmortal,Diablo Immortal
+cookierunkingdom,Cookie Run Kingdom
+cookierunovenbreak,Cookie Run Ovenbreak
+blackcloverm,Black Clover M
+onepunchmanworld,One Punch Man World
+dragonballlegends,Dragon Ball Legends
+dokkanbattle,Dokkan Battle
+bleachbravesouls,Bleach Brave Souls
+sevendeadlysinsgrandcross,Seven Deadly Sins Grand Cross
+saintseiyaawakening,Saint Seiya Awakening
+goddessofvictorynikke,Goddess of Victory Nikke
+sololevelingarise,Solo Leveling Arise
+persona5thephantomx,Persona 5 The Phantom X
+mir4,Mir4
+nightcrows,Night Crows
+browndust2,Brown Dust 2
+limbuscompany,Limbus Company
+counterside,Counter Side
+swordofconvallaria,Sword of Convallaria
+lifeafter,LifeAfter
+undawn,Undawn
+echocalypse,Echocalypse
+girlsfrontline2exilium,Girls Frontline 2 Exilium
+etheriarestart,Etheria Restart
+dragonraja,Dragon Raja
+odinvalhallarising,Odin Valhalla Rising
+finalfantasyviievercrisis,Final Fantasy VII Ever Crisis
+finalfantasybraveexvius,Final Fantasy Brave Exvius
+pokemonmastersex,Pokemon Masters EX
+monsterhunternow,Monster Hunter Now
+pokemongo,Pokemon GO
+harrypottermagicawakened,Harry Potter Magic Awakened
+clashofclans,Clash of Clans
+clashroyale,Clash Royale
+brawlstars,Brawl Stars
+riseofkingdoms,Rise of Kingdoms
+lordsmobile,Lords Mobile
+stateofsurvival,State of Survival
+whiteoutsurvival,Whiteout Survival
+lastwarsurvival,Last War Survival
+evony,Evony
+mobilestrike,Mobile Strike
+topwar,Top War
+callofdragons,Call of Dragons
+artofwar3,Art of War 3
+ageofempiresmobile,Age of Empires Mobile
+boombeach,Boom Beach
+hayday,Hay Day
+plantsvszombies2,Plants vs Zombies 2
+lastdayonearth,Last Day on Earth
+kingshot,Kingshot
+infinitykingdom,Infinity Kingdom
+vikingswarofclans,Vikings War of Clans
+totalbattle,Total Battle
+warpath,Warpath
+warandorder,War and Order
+castleclash,Castle Clash
+herowars,Hero Wars
+empirespuzzles,Empires & Puzzles
+puzzlessurvival,Puzzles & Survival
+survivorio,Survivor.io
+clashmini,Clash Mini
+ageoforigins,Age of Origins
+riseofcivilizations,Rise of Civilizations
+bloonstd6,Bloons TD 6
+roblox,Roblox
+minecraft,Minecraft
+amongus,Among Us
+stumbleguys,Stumble Guys
+subwaysurfers,Subway Surfers
+candycrushsaga,Candy Crush Saga
+coinmaster,Coin Master
+township,Township
+royalmatch,Royal Match
+monopolygo,Monopoly Go
+tocabocaworld,Toca Boca World
+zepeto,Zepeto
+eggyparty,Eggy Party
+supersus,Super Sus
+identityv,Identity V
+deadbydaylightmobile,Dead by Daylight Mobile
+gardenscapes,Gardenscapes
+homescapes,Homescapes
+fishdom,Fishdom
+fishingclash,Fishing Clash
+hungrysharkevolution,Hungry Shark Evolution
+bubblewitch3saga,Bubble Witch 3 Saga
+8ballpool,8 Ball Pool
+carrompool,Carrom Pool
+miniworld,Mini World
+blockmango,Blockman Go
+pkxd,PK XD
+avakinlife,Avakin Life
+loveanddeepspace,Love and Deepspace
+infinitynikki,Infinity Nikki
+lovenikki,Love Nikki
+shiningnikki,Shining Nikki
+mytalkingtom2,My Talking Tom 2
+angrybirds2,Angry Birds 2
+brawlhalla,Brawlhalla
+higgsdominoisland,Higgs Domino Island
+zyngapoker,Zynga Poker
+uno,UNO
+ludoking,Ludo King
+yugiohduellinks,Yu-Gi-Oh Duel Links
+marvelsnap,Marvel Snap
+legendsofruneterra,Legends of Runeterra
+pokemontcgpocket,Pokemon TCG Pocket
+hearthstone,Hearthstone
+shadowverse,Shadowverse
+efootball,eFootball
+easportsfcmobile,EA Sports FC Mobile
+dreamleaguesoccer,Dream League Soccer
+scorehero2,Score Hero 2
+nba2kmobile,NBA 2K Mobile
+mlb9innings24,MLB 9 Innings 24
+maddennflmobile,Madden NFL Mobile
+wwesupercard,WWE SuperCard
+realracing3,Real Racing 3
+asphalt9legends,Asphalt 9 Legends
+csrracing2,CSR Racing 2
+needforspeednolimits,Need for Speed No Limits
+garenaspeeddrifters,Garena Speed Drifters
+topeleven,Top Eleven
+golfclash,Golf Clash
+rocketleaguesideswipe,Rocket League Sideswipe
+hillclimbracing2,Hill Climb Racing 2
+googleplaygiftcard,Google Play Gift Card
+steamwalletcode,Steam Wallet Code
+garenashells,Garena Shells
+razergold,Razer Gold
+unipinvoucher,UniPin Voucher
+applegiftcard,Apple Gift Card
+playstationstorecard,PlayStation Store Card
+xboxgiftcard,Xbox Gift Card
+nintendoeshopcard,Nintendo eShop Card
+robloxgiftcard,Roblox Gift Card

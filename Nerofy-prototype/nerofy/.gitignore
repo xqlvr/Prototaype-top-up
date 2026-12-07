@@ -1,0 +1,11 @@
+.dart_tool/
+build/
+.gradle/
+.idea/
+*.iml
+local.properties
+key.properties
+*.jks
+.flutter-plugins*
+.packages
+pubspec.lock
