@@ -14,6 +14,18 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Locate Flutter project
+        run: |
+          set -euo pipefail
+          FILE="$(find . -name pubspec.yaml -not -path '*/.dart_tool/*' -not -path './.git/*' | head -1)"
+          if [ -z "$FILE" ]; then
+            echo "pubspec.yaml tidak ditemukan di repo. Upload isi folder proyek Nerofy (lib, android, test, pubspec.yaml)."
+            ls -la
+            exit 1
+          fi
+          echo "PROJECT_DIR=$(dirname "$FILE")" >> "$GITHUB_ENV"
+          echo "Project ditemukan di: $(dirname "$FILE")"
+
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
@@ -27,6 +39,7 @@ jobs:
           cache: true
 
       - name: Generate Android Gradle scaffold (keeps Nerofy files)
+        working-directory: ${{ env.PROJECT_DIR }}
         run: |
           set -euo pipefail
           if [ ! -f android/build.gradle ] && [ ! -f android/build.gradle.kts ]; then
@@ -39,20 +52,24 @@ jobs:
           fi
 
       - name: Install dependencies
+        working-directory: ${{ env.PROJECT_DIR }}
         run: flutter pub get
 
       - name: Analyze
+        working-directory: ${{ env.PROJECT_DIR }}
         run: flutter analyze --no-fatal-infos
 
       - name: Run tests
+        working-directory: ${{ env.PROJECT_DIR }}
         run: flutter test
 
       - name: Build APK
+        working-directory: ${{ env.PROJECT_DIR }}
         run: flutter build apk --release
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: nerofy-release-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
+          path: ${{ env.PROJECT_DIR }}/build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
